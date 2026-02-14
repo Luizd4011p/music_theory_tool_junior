@@ -1,1 +1,0 @@
-# music_theory_tool_junior
